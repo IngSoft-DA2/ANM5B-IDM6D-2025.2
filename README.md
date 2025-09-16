@@ -108,6 +108,11 @@ Basándose en la lógica de negocio del festival, identificar qué endpoints fal
 - Implementar validaciones de negocio
 - Agregar manejo de errores
 
+### No olviden incluir:
+- Nombre y número de estudiante en el readme.md principal
+- Documentar todas las decisiones tomadas
+- En el caso de uso, modelo de IA utilizado para complementar el desarrollo
+
 ## Estructura del proyecto
 
 El proyecto incluye una implementación base en la carpeta `FestivalMontevideo.API/` que contiene:
