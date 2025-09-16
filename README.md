@@ -22,7 +22,7 @@ Deberán completar tanto la documentación como la implementación de esta API, 
 
 1. **Análisis de Requerimientos**: Identificar endpoints faltantes basándose en la lógica de negocio
 2. **Documentación**: Completar la especificación de la API
-3. **Implementación**: Desarrollar los endpoints faltantes en .NET, analizar la calidad del código existente y proponer mejoras de refactoring donde sea necesario
+3. **Implementación**: Desarrollar al menos uno de los endpoints faltantes en .NET, analizar la calidad del código existente y proponer mejoras de refactoring donde sea necesario
 
 ## Especificación de la API (Incompleta)
 
