@@ -1,0 +1,13 @@
+<div class="container">
+  <h2>Dashboard</h2>
+  <p>This is a protected page. You can only see it when authenticated.</p>
+
+  <p>Token expires in: <strong>{{ remainingSeconds }}</strong> seconds</p>
+
+  <div class="actions">
+    <a routerLink="/">Home</a>
+    <button type="button" (click)="logout()">Logout</button>
+  </div>
+</div>
+
+

@@ -1,0 +1,20 @@
+<div class="container">
+  <h2>Welcome</h2>
+  <p>This is a public page.</p>
+
+  <nav class="nav">
+    <a routerLink="/login">Login</a>
+    <a routerLink="/dashboard">Dashboard (protected)</a>
+  </nav>
+
+  <div *ngIf="(isAuthenticated$ | async); else loggedOut">
+    <p>You are logged in.</p>
+    <button type="button" (click)="logout()">Logout</button>
+  </div>
+
+  <ng-template #loggedOut>
+    <p>You are not logged in.</p>
+  </ng-template>
+</div>
+
+
